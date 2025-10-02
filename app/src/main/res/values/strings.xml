@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name" translatable="false">Recuperatorio</string>
+    <string name="dolares" translatable="false">Dolares</string>
+    <string name="euros" translatable="false">Euros</string>
+    <string name="euros_a_d_lares" translatable="false">Euros a Dólares</string>
+    <string name="d_lares_a_euros" translatable="false">Dólares a Euros</string>
+    <string name="cambio_a" translatable="false">Cambio a ...</string>
+    <string name="convertir" translatable="false">Convertir</string>
+</resources>
